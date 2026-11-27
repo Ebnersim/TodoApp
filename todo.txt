@@ -3,4 +3,3 @@
 3. Theoriefragen beantworten [mittel]
 4. Branches und Merges üben [mittel]
 5. Repository auf GitHub hochladen [niedrig]
-6. FEHLERHAFTE AUFGABE - BITTE LOESCHEN
