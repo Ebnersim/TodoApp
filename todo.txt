@@ -1,0 +1,3 @@
+1. Git installieren und einrichten
+2. Erstes Repository erstellen
+3. Theoriefragen beantworten
