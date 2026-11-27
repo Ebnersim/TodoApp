@@ -1,5 +1,5 @@
-1. Git installieren und einrichten
-2. Erstes Repository erstellen
-3. Theoriefragen beantworten
+1. Git installieren und einrichten [hoch]
+2. Erstes Repository erstellen [hoch]
+3. Theoriefragen beantworten [mittel]
 4. Branches und Merges üben
 5. Repository auf GitHub hochladen
