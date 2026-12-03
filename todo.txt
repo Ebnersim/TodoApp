@@ -4,3 +4,4 @@
 4. Branches und Merges üben [mittel]
 5. Repository auf GitHub hochladen [niedrig]
 6. Projekt auf GitHub hochladen
+7. Online auf GitHub ergänzt [niedrig]
