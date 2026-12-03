@@ -6,3 +6,4 @@
 6. Projekt auf GitHub hochladen
 7. Online auf GitHub ergänzt [niedrig]
 8. Lokale Änderung nach Pull gepusht [mittel]
+9. Pull Request erstellen [hoch]
